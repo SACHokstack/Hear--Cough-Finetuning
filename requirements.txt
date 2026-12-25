@@ -1,0 +1,9 @@
+huggingface_hub
+joblib
+librosa
+numpy
+pandas
+scikit-learn
+tensorflow
+tqdm
+xgboost

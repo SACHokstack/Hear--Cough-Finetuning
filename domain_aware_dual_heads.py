@@ -162,5 +162,3 @@ model_f.fit(Xf_all, forced_lab)
 # Save final models
 dump({"model_p": model_p, "scaler_p": scaler_p, "model_f": model_f, "scaler_f": scaler_f}, "hear_tb_prize_domain_aware.joblib")
 print("✅ Domain-Aware Prize model saved as hear_tb_prize_domain_aware.joblib")
-
-print("\nReply with the new Patient AUC number. Then we immediately build Gradio demo + ablation table + full Novel Task Prize write-up.")
